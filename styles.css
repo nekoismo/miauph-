@@ -1,0 +1,72 @@
+:root {
+    --marrom: #835E48;
+    --marrom-escuro: #4E3629;
+    --rosa: #E4A9A8;
+    --creme: #F2E2BA;
+}
+
+body {
+    background-color: var(--creme);
+    color: var(--marrom);
+    font-family: "Work Sans", sans-serif;
+}
+
+h1, h2, h3, .navbar-brand {
+    color: var(--marrom);
+    font-family: "Aboreto", sans-serif;
+}
+
+.bg-light {
+    background-color: #fff9eb !important;
+}
+
+.lead, .fst-italic, blockquote {
+    font-family: "Arapey", serif;
+    font-style: italic;
+}
+
+.navbar.bg-body-tertiary {
+    background-color: var(--rosa) !important;
+}
+
+.btn-primary,
+.btn-outline-primary,
+.btn-outline-secondary {
+    --bs-btn-bg: var(--rosa);
+    --bs-btn-border-color: var(--rosa);
+    --bs-btn-color: var(--marrom-escuro);
+    --bs-btn-hover-bg: #d98f8d;
+    --bs-btn-hover-border-color: #d98f8d;
+    --bs-btn-hover-color: var(--marrom-escuro);
+    --bs-btn-active-bg: #d98f8d;
+    --bs-btn-active-border-color: #d98f8d;
+    --bs-btn-active-color: var(--marrom-escuro);
+}
+
+.table {
+    --bs-table-bg: #fff9eb;
+    --bs-table-striped-bg: #ffe2e2;
+    --bs-table-color: var(--marrom);
+    --bs-table-border-color: rgba(131, 94, 72, 0.25);
+}
+
+.card {
+    background-color: #fff9eb;
+    border-color: rgba(131, 94, 72, 0.25);
+    color: var(--marrom);
+}
+
+.form-control:focus {
+    border-color: var(--rosa);
+    box-shadow: 0 0 0 0.25rem rgba(228, 169, 168, 0.35);
+}
+
+.form-control, .form-select {
+    background-color: #fffdf6;
+    border-color: rgba(131, 94, 72, 0.35);
+    color: var(--marrom);
+}
+
+a:not(.btn) {
+    color: var(--marrom);
+}
